@@ -31,8 +31,8 @@ export function Concierge() {
       <div className="concierge-banner">
         <img
           className="concierge-banner__img"
-          src="/images/concierge/concierge-banner.webp"
-          alt="Warm neutral private living room with beige sofa, camel throw, and natural daylight"
+          src="/images/editorial/aesthetics-delivered.webp"
+          alt="Two women applying skincare products together in a calm beauty setting; illustrative stock photography"
           width={1800}
           height={980}
           loading="lazy"
@@ -72,10 +72,10 @@ export function Concierge() {
               </p>
               <figure className="concierge-index__thumb">
                 <img
-                  src="/images/editorial/mens-aesthetics-portrait.webp"
-                  alt="Editorial portrait of a man seated in soft natural light against a warm neutral wall; illustrative lifestyle photography"
-                  width={720}
-                  height={900}
+                  src="/images/concierge/care-lifestyle.jpg"
+                  alt="A man receiving professional skincare treatment in a clinical setting; illustrative stock photography"
+                  width={1800}
+                  height={1200}
                   loading="lazy"
                   decoding="async"
                 />

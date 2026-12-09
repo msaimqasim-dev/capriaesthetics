@@ -1335,9 +1335,12 @@ button {
 }
 .concierge-index {
   display: grid;
-  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
-  gap: clamp(36px, 5vw, 76px);
+  grid-template-columns: minmax(0, 40%) minmax(0, 60%);
+  gap: 0;
   align-items: start;
+}
+.concierge-index__lead {
+  padding-right: clamp(36px, 5vw, 76px);
 }
 .concierge-index__lead .display {
   color: var(--color-espresso-dark);
@@ -1349,21 +1352,22 @@ button {
   max-width: 380px;
 }
 .concierge-index__thumb {
-  margin: 28px 0 0;
-  display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
-  gap: 18px;
-  align-items: center;
-  padding-top: 22px;
-  border-top: 1px solid var(--color-border-champagne);
+  margin: 36px 0 0;
+  display: block;
 }
 .concierge-index__thumb img {
-  width: 112px;
+  display: block;
+  width: 100%;
   aspect-ratio: 4 / 5;
+  max-height: 520px;
   object-fit: cover;
-  object-position: 50% 20%;
+  object-position: 50% 38%;
+  filter: saturate(0.82) sepia(0.06) contrast(0.96);
 }
 .concierge-index__thumb figcaption {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border-champagne);
   font-family: var(--font-display);
   font-style: italic;
   font-size: 19px;
@@ -1434,7 +1438,7 @@ button {
   grid-template-columns: 38px minmax(0, 1fr) 20px;
   align-items: center;
   gap: 16px;
-  padding: 20px 0;
+  padding: 24px 0;
   background: none;
   border: 0;
   text-align: left;
@@ -1533,7 +1537,9 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.42;
+  object-position: 50% 50%;
+  opacity: 0.58;
+  filter: sepia(0.12) saturate(0.78) brightness(0.88);
 }
 .booking-intro__shade {
   position: absolute;
@@ -1662,6 +1668,7 @@ button {
   height: 100%;
   object-fit: cover;
   object-position: 55% 48%;
+  filter: sepia(0.08) saturate(0.82) contrast(0.98);
 }
 .locations-band__shade {
   position: absolute;
@@ -2081,51 +2088,38 @@ button {
 }
 .closing {
   position: relative;
+  min-height: clamp(460px, 42vw, 620px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
   text-align: center;
-  padding-block: clamp(80px, 10vw, 130px);
-  background: #141210;
+  background: var(--color-espresso-dark);
   border-top: 1px solid var(--color-border-dark);
 }
 .closing__img {
   position: absolute;
-  inset: -6%;
-  width: 112%;
-  height: 112%;
-  object-fit: cover;
-  object-position: 28% 50%;
-  opacity: 0.9;
-  filter: brightness(1.18) contrast(1.06);
-  animation: water-drift 26s ease-in-out infinite alternate;
-  pointer-events: none;
-}
-@keyframes water-drift {
-  from { transform: translate(-1.8%, -0.8%) scale(1.02); }
-  to { transform: translate(1.8%, 0.8%) scale(1.05); }
-}
-.closing__shimmer {
-  position: absolute;
   inset: 0;
-  pointer-events: none;
-  background: radial-gradient(ellipse at 50% 62%, rgba(222, 211, 197, 0.14), transparent 58%);
-  animation: shimmer-pulse 10s ease-in-out infinite alternate;
-}
-@keyframes shimmer-pulse {
-  from { opacity: 0.45; }
-  to { opacity: 0.9; }
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 40%;
+  filter: sepia(0.1) saturate(0.78) contrast(0.96);
 }
 .closing__shade {
   position: absolute;
   inset: 0;
-  pointer-events: none;
   background:
-    radial-gradient(ellipse at center, rgba(28, 25, 20, 0.22) 0%, rgba(23, 23, 23, 0.76) 85%),
-    linear-gradient(180deg, rgba(23, 23, 23, 0.14) 0%, rgba(23, 23, 23, 0.94) 100%);
+    linear-gradient(180deg, rgba(44, 37, 31, 0.28), rgba(44, 37, 31, 0.68)),
+    linear-gradient(90deg, rgba(52, 59, 45, 0.42), rgba(44, 37, 31, 0.36));
 }
 .closing__inner {
   position: relative;
   z-index: 1;
+  width: min(780px, calc(100% - 40px));
   max-width: 780px;
+  margin-inline: auto;
+  padding-block: clamp(64px, 8vw, 110px);
 }
 .closing__title {
   color: var(--color-ivory);
@@ -2315,6 +2309,14 @@ button {
   }
   .booking-split {
     min-height: 0;
+  }
+  .concierge-index__lead {
+    padding-right: 0;
+  }
+  .concierge-index__list {
+    margin-top: 48px;
+    padding-left: 0;
+    border-left: 0;
   }
   .booking-intro,
   .contact-invite {
@@ -2552,6 +2554,10 @@ button {
   }
   .concierge-panel__actions .btn,
   .events-feature__actions .btn,
+  .closing__inner {
+    width: calc(100% - 40px);
+    padding-block: 48px 56px;
+  }
   .closing__cta .btn,
   .form__actions .btn {
     width: 100%;

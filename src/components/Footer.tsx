@@ -35,17 +35,16 @@ export function Footer() {
         <section className="closing" aria-labelledby="closing-title">
           <img
             className="closing__img"
-            src="/images/editorial/closing-water.webp"
+            src="/images/editorial/final-cta-portrait.webp"
             alt=""
             aria-hidden="true"
-            width={1800}
-            height={900}
+            width={4160}
+            height={6240}
             loading="lazy"
             decoding="async"
           />
-          <div className="closing__shimmer" aria-hidden="true" />
           <div className="closing__shade" aria-hidden="true" />
-          <div className="container closing__inner" data-reveal>
+          <div className="closing__inner" data-reveal>
             <h2 id="closing-title" className="display display--xl closing__title">
               Beauty begins <em className="display__italic">with you.</em>
             </h2>

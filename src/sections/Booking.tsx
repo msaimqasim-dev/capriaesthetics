@@ -64,7 +64,7 @@ export function Booking() {
         <div className="booking-intro">
           <img
             className="booking-intro__bg"
-            src="/images/editorial/booking-water.webp"
+            src="/images/editorial/appointments-room.jpg"
             alt=""
             aria-hidden="true"
             width={900}

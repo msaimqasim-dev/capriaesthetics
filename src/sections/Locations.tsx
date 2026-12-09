@@ -10,7 +10,7 @@ export function Locations() {
       <img
         className="locations-band__img"
         src="/images/locations/arizona-desert.webp"
-        alt="Sunlit Arizona desert landscape with saguaro cactus and layered mountain ridges in warm late-day light"
+        alt="Authentic Arizona desert garden with diverse cacti and distant mountain ridges; illustrative landscape photography"
         width={1800}
         height={960}
         loading="lazy"
