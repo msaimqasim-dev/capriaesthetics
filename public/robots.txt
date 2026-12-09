@@ -1,0 +1,12 @@
+# Capri Aesthetics — STAGING / PREVIEW
+# Keep this site out of search indexes until launch approval.
+# At launch: replace the rules below with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://www.injectorcapri.com/sitemap.xml
+# and remove the noindex meta tag in index.html.
+
+User-agent: *
+Disallow: /
+
+Sitemap: https://www.injectorcapri.com/sitemap.xml

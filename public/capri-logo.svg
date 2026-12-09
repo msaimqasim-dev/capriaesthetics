@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" role="img" aria-labelledby="title desc">
+  <title id="title">Capri Aesthetics</title>
+  <desc id="desc">Luxury editorial wordmark in warm ivory for use on dark backgrounds, with a sweeping light-reflection arc and a subtle four-point sparkle.</desc>
+  <defs>
+    <style>
+      .primary {
+        fill: #F5F0E8;
+        font-family: "Bodoni 72", "Didot", "Bodoni MT", "Times New Roman", serif;
+        font-size: 250px;
+        font-weight: 400;
+        letter-spacing: 18px;
+      }
+      .script {
+        fill: #F5F0E8;
+        font-family: "Bodoni 72", "Didot", "Bodoni MT", "Times New Roman", serif;
+        font-size: 178px;
+        font-style: italic;
+        font-weight: 400;
+        letter-spacing: -5px;
+      }
+      .tagline {
+        fill: #DED3C5;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 27px;
+        font-weight: 400;
+        letter-spacing: 15px;
+      }
+    </style>
+  </defs>
+
+  <!-- Main wordmark -->
+  <text class="primary" x="800" y="315" text-anchor="middle">CAPRI</text>
+
+  <!-- Delicate orbit-like reflection stroke -->
+  <path d="M115 390 C 360 240, 760 205, 1125 225 C 1325 237, 1455 210, 1510 150"
+        fill="none" stroke="#DED3C5" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
+  <path d="M145 394 C 390 270, 755 238, 1095 250"
+        fill="none" stroke="#F5F0E8" stroke-width="1" stroke-linecap="round" opacity="0.42"/>
+
+  <!-- Elegant secondary word -->
+  <text class="script" x="800" y="432" text-anchor="middle">Aesthetics</text>
+
+  <!-- Minimal four-point light sparkle -->
+  <path d="M1432 40 C1440 104 1448 112 1512 120 C1448 128 1440 136 1432 200 C1424 136 1416 128 1352 120 C1416 112 1424 104 1432 40Z"
+        fill="#F5F0E8" opacity="0.96"/>
+
+  <!-- Brand tagline -->
+  <text class="tagline" x="800" y="505" text-anchor="middle">BEAUTY BEYOND THE SURFACE</text>
+</svg>

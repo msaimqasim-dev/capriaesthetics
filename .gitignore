@@ -1,0 +1,55 @@
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+
+# Deployment
+.vercel/
+.netlify/
+
+# Cache
+.turbo/
+.cache/
+.parcel-cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# Private certificates and keys
+*.pem
+*.key
+*.p12
+*.pfx
