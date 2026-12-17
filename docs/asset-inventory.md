@@ -2,7 +2,7 @@
 
 All imagery across the 18-page website is stored locally under `public/images/` (zero external hotlinks, zero AI-generated replacement photography, and zero duplicated stock images across sections). Only Capri Wagenti's authentic portrait, the approved homepage hero artwork (and its preload), and the Open Graph share card appear more than once.
 
-The Meet Capri training gallery uses client-supplied scans in `public/images/Certificates/`. Each card loads a JPEG preview and opens a full-resolution PNG. The original PDFs are stored alongside those files.
+The Meet Capri training gallery uses client-supplied scans in `public/images/Certificates/`. Each card loads a JPEG preview and opens an upright PDF in a new tab. The original PDFs are stored alongside the rotated copies.
 
 ## Licensing
 

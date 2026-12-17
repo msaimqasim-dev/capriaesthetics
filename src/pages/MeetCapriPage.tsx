@@ -9,18 +9,21 @@ const trainingCertificates = [
     date: "2026-07-11",
     label: "July 11, 2026",
     file: "hyaluronic-acid-fillers",
+    pdf: "INTERNATIONAL.pdf",
   },
   {
     title: "Cosmetic Neuromodulators",
     date: "2026-07-11",
     label: "July 11, 2026",
     file: "cosmetic-neuromodulators",
+    pdf: "cosmetic-neuromodulators.pdf",
   },
   {
     title: "Hyaluronic Acid Fillers – Cannula Training",
     date: "2026-07-12",
     label: "July 12, 2026",
     file: "hyaluronic-acid-fillers-cannula",
+    pdf: "hyaluronic-acid-fillers-cannula.pdf",
   },
 ];
 
@@ -166,16 +169,16 @@ export function MeetCapriPage() {
             </p>
           </header>
           <ul className="training-certificates__list">
-            {trainingCertificates.map(({ title, date, label, file }) => {
+            {trainingCertificates.map(({ title, date, label, file, pdf }) => {
               const imagePath = `/images/Certificates/${file}`;
               return (
                 <li className="training-certificates__course" key={file}>
                   <a
                     className="training-certificates__link"
-                    href={`${imagePath}.png`}
+                    href={`/images/Certificates/${pdf}`}
                     target="_blank"
                     rel="noopener"
-                    aria-label={`View ${title} certificate at full size (opens in a new tab)`}
+                    aria-label={`View ${title} certificate PDF (opens in a new tab)`}
                     aria-describedby={`training-date-${file}`}
                   >
                     <span className="training-certificates__frame">
